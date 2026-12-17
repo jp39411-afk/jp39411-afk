@@ -1,6 +1,6 @@
 # Hi, I'm James 👋
 
-I work in talent at **Wolt (part of DoorDash)** in Stockholm, and I spend my evenings building AI tools that make recruiting, job hunting and everyday life a bit smarter.
+I'm **Head of Talent Acquisition at DoorDash International** in Stockholm, building AI-enabled recruiting teams. In my spare time I build AI tools that make recruiting and everyday life a bit smarter.
 
 I don't come from a traditional engineering background. I build by pairing with AI: I design the product, write the spec, and ship it with **Claude Code** and **Lovable** working side by side on the same repo. Everything here is real software that I use.
 
@@ -16,13 +16,6 @@ A members-only learning site for recruiters who want to keep up with AI and the 
 - **AI-written topic briefings**: state of play, what changed this week, open debates, key stats, glossary, learning paths and quizzes
 - **Jobs collector** that pulls recruiting roles from company career sites, job boards and ATS feeds across Europe, then classifies them by level, specialism and fit using Claude
 - Company data built from Wikidata and other open sources, refreshed on a schedule with GitHub Actions
-
-### 🧭 Career Desk: an AI job-search workspace
-A private dashboard that runs a job search end to end.
-- Automated job collection from career sites, boards and LinkedIn, deduplicated and scored for fit with a reason and "watch-outs"
-- Map view, saved jobs, application tracking and target companies
-- **On-demand tailored CVs** generated with Claude for each role
-- Built multi-user from day one, with row-level security on every personal table
 
 ### ⭕ Life in Balance: a personal life coach
 Like a fitness app with activity rings, but for money, admin and goals.
@@ -47,7 +40,7 @@ My way of working: a shared `roadmap.md` and `AGENTS.md` in each repo, so two AI
 
 ## 💡 What I'm into
 - AI agents and how they change recruiting and the world of work
-- Turning messy real-world data (jobs, companies, money) into something useful
+- Turning messy real-world data (companies, the jobs market, money) into something useful
 - Building practical tools fast, without waiting for an engineering team
 
 ---
