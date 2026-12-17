@@ -12,10 +12,14 @@ I don't come from a traditional engineering background. I build by pairing with 
 
 ### 🌌 Talent Atlas: a living map of AI and recruiting
 A members-only learning site for recruiters who want to keep up with AI and the changing world of work.
+
+![Talent Atlas: 638 articles across 13 topics as an interactive 3D map](images/talent-atlas-3d-map.jpg)
 - **3D knowledge graph** (three.js) of ~700 articles, topics and branches you can fly through, rotate and click into
 - **AI-written topic briefings**: state of play, what changed this week, open debates, key stats, glossary, learning paths and quizzes
 - **Jobs collector** that pulls recruiting roles from company career sites, job boards and ATS feeds across Europe, then classifies them by level, specialism and fit using Claude
 - Company data built from Wikidata and other open sources, refreshed on a schedule with GitHub Actions
+
+<img src="images/talent-atlas-grow.jpg" alt="Grow: AI readiness steps, skills checks, weekly programme and topic briefings" width="100%">
 
 ### ⭕ Life in Balance: a personal life coach
 Like a fitness app with activity rings, but for money, admin and goals.
