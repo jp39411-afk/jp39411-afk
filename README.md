@@ -10,13 +10,13 @@ I don't come from a traditional engineering background. I build by pairing with 
 
 ## 🛠 What I'm building
 
-### 🗺️ Talent Acquisition AI Map: find AI tools for every stage of hiring
-A free, searchable directory of AI skills and open-source projects for recruiters. **[Search the map →](https://jp39411-afk.github.io/talent-acquisition-ai-map/)**
+### 🗺️ Recruiting Skills on GitHub: a map of 1,667 AI skills for recruiters
+A free, searchable table showing what each skill does, which stage of recruiting it's for and who made it. **[Open the table →](https://jp39411-afk.github.io/talent-acquisition-ai-map/)**
 
-[![The Talent Acquisition AI Map: a search page for AI skills and projects](images/talent-acquisition-ai-map.png)](https://jp39411-afk.github.io/talent-acquisition-ai-map/)
-- **1,920 AI skills** sorted by stage of hiring, from role intake to onboarding, plus 769 open-source projects
-- Made for recruiters: search in plain English, no coding needed
-- The tools are made by other people, and **all 742 authors are credited**
+[![Recruiting Skills on GitHub: a table of skills grouped by recruiting stage](images/talent-acquisition-ai-map.png)](https://jp39411-afk.github.io/talent-acquisition-ai-map/)
+- **1,667 AI skills** sorted by recruiting stage and task, from role intake to onboarding, plus 757 open-source projects
+- Made for recruiters: search, filter and group it like a spreadsheet, no coding needed
+- The tools are made by other people, and **all 731 authors are credited**
 - [See how I made it](https://github.com/jp39411-afk/talent-acquisition-ai-map)
 
 ### 🌌 Talent Atlas: a living map of AI and recruiting
