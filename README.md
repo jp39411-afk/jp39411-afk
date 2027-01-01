@@ -10,6 +10,15 @@ I don't come from a traditional engineering background. I build by pairing with 
 
 ## 🛠 What I'm building
 
+### 🗺️ Talent Acquisition AI Map: find AI tools for every stage of hiring
+A free, searchable directory of AI skills and open-source projects for recruiters. **[Search the map →](https://jp39411-afk.github.io/talent-acquisition-ai-map/)**
+
+[![The Talent Acquisition AI Map: a search page for AI skills and projects](images/talent-acquisition-ai-map.png)](https://jp39411-afk.github.io/talent-acquisition-ai-map/)
+- **1,920 AI skills** sorted by stage of hiring, from role intake to onboarding, plus 769 open-source projects
+- Made for recruiters: search in plain English, no coding needed
+- The tools are made by other people, and **all 742 authors are credited**
+- [See how I made it](https://github.com/jp39411-afk/talent-acquisition-ai-map)
+
 ### 🌌 Talent Atlas: a living map of AI and recruiting
 A members-only learning site for recruiters who want to keep up with AI and the changing world of work.
 
