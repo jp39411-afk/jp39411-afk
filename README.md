@@ -12,10 +12,10 @@ All the tools in this personal github are my own independent projects with no af
 
 ## 🛠 What I'm building
 
-### 🗺️ Recruiting Skills on GitHub: a map of 1,600+ AI skills for recruiters
-A free, searchable table showing what each skill does, which stage of recruiting it's for and who made it. It updates automatically every week. **[Open the table →](https://jp39411-afk.github.io/talent-acquisition-ai-map/)**
+### 🗺️ AI Skills for Recruiters on GitHub
+A free, searchable directory of more than 1,600 Claude and Codex skills, showing what each skill does, which stage of recruiting it's for and who made it. It updates automatically every week. **[Open the table →](https://jp39411-afk.github.io/talent-acquisition-ai-map/)**
 
-[![Recruiting Skills on GitHub: a table of skills grouped by recruiting stage](images/talent-acquisition-ai-map.png)](https://jp39411-afk.github.io/talent-acquisition-ai-map/)
+[![AI Skills for Recruiters on GitHub: a table of skills grouped by recruiting stage](images/talent-acquisition-ai-map.png)](https://jp39411-afk.github.io/talent-acquisition-ai-map/)
 - **More than 1,600 AI skills** sorted by recruiting stage and task, from role intake to onboarding, plus more than 700 open-source projects
 - Made for recruiters: search, filter and group it like a spreadsheet, no coding needed
 - The tools are made by other people, and **every author is credited**. Use them [at your own risk](https://github.com/jp39411-afk/talent-acquisition-ai-map/blob/main/DISCLAIMER.md)
