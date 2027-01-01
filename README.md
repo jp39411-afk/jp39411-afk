@@ -4,7 +4,7 @@ I'm **Head of Talent Acquisition at DoorDash International** in Stockholm, build
 
 I don't come from a traditional engineering background. I build by pairing with AI: I design the product, write the spec, and ship it with **Claude Code** and **Lovable** working side by side on the same repo. Everything here is real software that I use.
 
-All the tools here are personal projects with no affliation to any organisation and containing no corporate data in any form.
+All the tools in this personal github are my own independent projects with no affliation to any organisation and containing no corporate data in any form.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jpp39-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jpp39/)
 
