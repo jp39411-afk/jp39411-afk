@@ -1,6 +1,6 @@
 # Hi, I'm James 👋
 
-I'm **Head of Talent Acquisition at DoorDash International** in Stockholm, building AI-enabled recruiting teams. In my spare time I build AI tools that make recruiting and everyday life a bit smarter.
+I'm a **Head of Talent Acquisition at DoorDash International** based in Stockholm, building AI-enabled recruiting teams. In my spare time I build AI tools that make recruiting and everyday life a bit smarter.
 
 I don't come from a traditional engineering background. I build by pairing with AI: I design the product, write the spec, and ship it with **Claude Code** and **Lovable** working side by side on the same repo. Everything here is real software that I use.
 
